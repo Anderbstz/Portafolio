@@ -1,0 +1,35 @@
+
+> ander@0.1.0 build
+> npx next build
+
+ΓÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Ander\anderbstz\anderbstz\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Ander\anderbstz\anderbstz\ander\package-lock.json
+
+Γû▓ Next.js 16.2.1 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./ander/src/components/Portfolio.tsx:1:17
+You're importing a module that depends on `useEffect` into a React Server Component module. This API is only available in Client Components. To fix, mark the file (or its parent) with the `"use client"` directive.
+    Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+> 1 | import React, { useEffect } from 'react';
+    |                 ^^^^^^^^^
+  2 |
+  3 | const logo = "/NuitCod.png";
+  4 | const foto = "/Ander_Foto.jpg";
+
+Ecmascript file had an error
+
+Import trace:
+  Server Component:
+    ./ander/src/components/Portfolio.tsx
+    ./ander/src/app/page.tsx
+
+
+    at <unknown> (./ander/src/components/Portfolio.tsx:1:17)

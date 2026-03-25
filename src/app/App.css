@@ -1,0 +1,334 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+@import url("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css");
+
+:root {
+  --primary: #0b2c57;
+  --text: #ffffff;
+  --muted: #c3c6e8;
+  --highlight: #134686;
+}
+
+/* Background global */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(circle at top, #0e1235, #050610, #020308);
+  color: var(--text);
+}
+
+/* NAVBAR ------------------------------------------------ */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  backdrop-filter: blur(12px);
+  background: rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--highlight);
+}
+
+.brand-logo {
+  width: 28px;
+  height: 28px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--muted);
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--highlight);
+}
+
+.nav-icons a {
+  color: var(--muted);
+  margin-left: 16px;
+  font-size: 1.2rem;
+  transition: 0.2s;
+}
+
+.nav-icons a:hover {
+  color: var(--highlight);
+}
+
+/* HERO ------------------------------------------------ */
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+
+  /* CENTRAR TODO COMO CRISTIAN ORREGO */
+  max-width: 1100px;
+  margin: 60px auto 0 auto; /* margen auto izquierda + derecha */
+  padding: 40px 20px;
+}
+
+.hero-content {
+  width: 50%;
+  max-width: 520px; /* perfecto para lectura */
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.primary {
+  color: var(--highlight);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+.highlight {
+  color: var(--highlight);
+}
+
+.hero-description {
+  margin-top: 14px;
+  line-height: 1.5rem;
+  color: var(--muted);
+}
+
+.hero-box {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  backdrop-filter: blur(14px);
+  padding: 50px;
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+
+  transition: 0.3s ease-in-out;
+}
+
+.hero-box:hover {
+  box-shadow: 0 0 45px rgba(0, 90, 255, 0.15);
+}
+/* BUTTONS ------------------------------------------------ */
+.hero-buttons {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 14px;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  background: #11172b;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  text-decoration: none;
+  transition: 0.2s;
+  line-height: 1;
+}
+
+.btn-icon i {
+  font-size: 1rem;
+}
+
+.btn-icon:hover {
+  background: var(--primary);
+  transform: translateY(-3px);
+}
+
+/* AVATAR ------------------------------------------------ */
+.hero-avatar {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-avatar img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, var(--highlight), var(--primary)) border-box;
+}
+
+/* Sections ------------------------------------------------ */
+.section {
+  padding: 80px 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  margin: 0 0 18px 0;
+  font-size: 2rem;
+}
+
+.section h2 .mark {
+  color: var(--highlight);
+}
+
+.section p {
+  color: var(--muted);
+}
+
+/* Contact buttons */
+.contact-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Skills ------------------------------------------------ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  background: #0e1430;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.skill-card h3,
+.experience-card h3 {
+  margin: 0 0 14px 0;
+}
+
+.icons-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #11172b;
+  border-radius: 12px;
+  width: 42px;
+  height: 42px;
+}
+
+.icon-badge i {
+  font-size: 22px;
+}
+
+/* Responsive ------------------------------------------------ */
+@media (max-width: 840px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .skills-grid,
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.projects-grid {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  padding: 1rem;
+  max-width: 340PX;
+}
+
+.project-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.project-card h3 {
+  margin: 1rem 0 0.3rem;
+}
+
+.project-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Ajuste solo para el certificado */
+.img-certificado {
+  max-width: 100%;
+  max-height: 260px;
+
+  object-fit: contain;
+
+  background: #ffffff;        /* fondo tipo diploma */
+  padding: 14px;              /* marco interno */
+  border-radius: 18px;        /* 🔵 redondeado real */
+
+  box-shadow: 
+    0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+#logros .projects-grid {
+  align-items: center;
+}
+
+#logros .project-card {
+  height: 420px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+
+  padding-top: 32px;   /* 🔑 sube visualmente ambas */
+}
+
+/* MAIN CONTAINER CENTERING */
+.app-container-center {
+  max-width: 1280px;
+  margin: 0 auto;
+  position: relative;
+  width: 100%;
+}
